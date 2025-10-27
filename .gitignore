@@ -1,21 +1,23 @@
-# Python
+# Ignore virtual env & cache
+.venv/
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
-*.log
-
-# Environments
-.env
-.venv/
-venv/
-env/
-ENV/
 .ipynb_checkpoints/
 
-# OS stuff
-.DS_Store
-Thumbs.db
+# Ignore large model files
+*.bin
+*.pt
+*.pth
+*.safetensors
 
-# Jupyter
-*.ipynb_checkpoints
+# Ignore logs & outputs
+logs/
+results_finetuned/
+*.zip
+*.tar
+*.gz
+# Ignore model checkpoints
+*/results_finetuned/
+*.pt
+*.bin
+*.safetensors
